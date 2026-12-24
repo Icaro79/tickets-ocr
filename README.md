@@ -4,7 +4,7 @@ Aplicación Android de [ookuldev](https://ookul.dev) que lee tickets de compra e
 
 Este repositorio contiene solo las descargas (APK firmadas) y sus notas de versión; el código fuente no se publica aquí.
 
-- **Descarga (última versión):** https://github.com/Icaro79/tickets-ocr/releases/latest/download/tickets-ocr.apk
+- **Descarga (última versión):** https://github.com/ookuldev/tickets-ocr/releases/latest/download/tickets-ocr.apk
 - Android 8 o superior
 - **Sin permiso de Internet**: tus compras no salen del teléfono. Sin cuenta, sin analítica externa, sin copia automática en la nube.
 - Beta: puede fallar con formatos de ticket que no conozca; revisa los datos extraídos antes de darlos por buenos.
